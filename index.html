@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Awarabook | Your Trip. Your Budget. Your Choice.</title>
+  <meta
+    name="description"
+    content="Awarabook is an Indian travel agency offering clean, customizable mountain and heritage road trips with Indian tourist vehicles — Ertiga, Dzire, Innova Crysta, Scorpio-N, and Force Tempo Traveller."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Clean Navbar -->
+  <nav class="navbar navbar-expand-lg ab-navbar sticky-top py-3">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <svg width="42" height="34" viewBox="0 0 64 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M4 44L22 14L33 30L42 18L60 44H4Z" fill="#16181D" />
+          <path d="M22 14L27 22L22 25L18 21L22 14Z" fill="#FFFFFF" opacity="0.9" />
+          <path d="M42 18L47 26L42 28L38 24L42 18Z" fill="#FFFFFF" opacity="0.9" />
+          <path d="M21 44C26 36 33 33 41 29C35 35 32 40 31 44H21Z" fill="#F57C00" />
+          <path d="M42 6C38.686 6 36 8.686 36 12C36 16.5 42 23 42 23C42 23 48 16.5 48 12C48 8.686 45.314 6 42 6Z" fill="#F57C00" />
+          <circle cx="42" cy="12" r="2.4" fill="#FFFFFF" />
+        </svg>
+        <div class="d-flex flex-column">
+          <span class="ab-brand-text">
+            <span class="text-ab-charcoal">AWARA</span><span class="text-ab-orange">BOOK</span>
+          </span>
+          <span class="ab-brand-tagline">Your Trip. Your Budget. Your Choice.</span>
+        </div>
+      </a>
+
+      <button
+        class="navbar-toggler border-0 shadow-none"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="fleet.html">Our Fleet</a></li>
+          <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3">
+          <a href="tel:+917840871273" class="small fw-semibold text-ab-charcoal d-none d-xl-inline-flex align-items-center gap-1">
+            <i class="bi bi-telephone text-ab-orange"></i> +91 7840871273
+          </a>
+          <a href="contact.html#bookingFormSection" class="btn btn-ab-orange btn-sm px-4 py-2">
+            Book Your Ride
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <span class="hero-pill mb-3">
+            <i class="bi bi-compass"></i> Indian Road Trips &amp; Mountain Tours
+          </span>
+          <h1 class="display-4 fw-bold lh-sm mb-3">
+            Need a Ride for <br />
+            <span class="text-ab-yellow">Your Next Trip?</span>
+          </h1>
+          <p class="fs-5 text-white-50 mb-4" style="max-width: 560px;">
+            Choose your Indian vehicle, share your expected budget, and travel comfortably to Manali, Rishikesh, Jaipur, or Kedarnath — completely your way.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="contact.html#bookingFormSection" class="btn btn-ab-orange btn-lg">
+              Book Your Ride Today
+            </a>
+            <a href="fleet.html" class="btn btn-ab-yellow btn-lg">
+              Explore Indian Fleet
+            </a>
+          </div>
+        </div>
+
+        <!-- Clean Quick Ride Form -->
+        <div class="col-lg-5">
+          <div class="hero-booking-card p-4 p-lg-5">
+            <h2 class="h5 fw-bold mb-1">Plan Your Dream Trip</h2>
+            <p class="small text-muted mb-4">Share your route and expected budget for an instant quote.</p>
+
+            <form class="ab-booking-form">
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <label class="form-label small fw-medium mb-1">Your Name</label>
+                  <input type="text" name="name" class="form-control" placeholder="Aarav Sharma" required />
+                </div>
+                <div class="col-sm-6">
+                  <label class="form-label small fw-medium mb-1">Phone / WhatsApp</label>
+                  <input type="tel" name="phone" class="form-control" placeholder="+91 98XXXXXXXX" required />
+                </div>
+                <div class="col-sm-6">
+                  <label class="form-label small fw-medium mb-1">Pickup City</label>
+                  <input type="text" name="pickup" class="form-control" placeholder="Delhi / Chandigarh" required />
+                </div>
+                <div class="col-sm-6">
+                  <label class="form-label small fw-medium mb-1">Destination</label>
+                  <input type="text" name="destination" class="form-control" placeholder="Manali / Kedarnath" required />
+                </div>
+                <div class="col-sm-6">
+                  <label class="form-label small fw-medium mb-1">Indian Vehicle</label>
+                  <select name="vehicle" class="form-select">
+                    <option value="Maruti Suzuki Dzire">Maruti Dzire (4+1)</option>
+                    <option value="Maruti Suzuki Ertiga" selected>Maruti Ertiga (6+1)</option>
+                    <option value="Toyota Innova Crysta">Innova Crysta (7+1)</option>
+                    <option value="Mahindra Scorpio-N">Scorpio-N (6+1)</option>
+                    <option value="Force Tempo Traveller">Tempo Traveller (12–17)</option>
+                    <option value="Force Urbania">Force Urbania (13–17)</option>
+                  </select>
+                </div>
+                <div class="col-sm-6">
+                  <label class="form-label small fw-medium mb-1">Expected Budget (₹)</label>
+                  <input type="number" name="budget" class="form-control" placeholder="e.g. 12000" min="1500" />
+                </div>
+                <div class="col-12 pt-1">
+                  <button type="submit" class="btn btn-ab-orange w-100 py-2">
+                    Discuss &amp; Negotiate Price
+                  </button>
+                </div>
+              </div>
+
+              <div class="ab-form-feedback alert alert-success mt-3 mb-0 d-none rounded-4">
+                <div class="small fw-medium mb-2">
+                  Request ready! Send directly on WhatsApp:
+                </div>
+                <a href="#" target="_blank" rel="noopener" class="btn btn-success btn-sm w-100 rounded-pill ab-wa-continue">
+                  <i class="bi bi-whatsapp me-1"></i> Send to +91 7840871273
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-Step Clean Workflow -->
+  <section class="section-pad bg-ab-warm">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="eyebrow">How It Works</span>
+        <h2 class="fw-bold mb-2">Your Budget, <span class="accent-underline">Your Package</span></h2>
+        <p class="text-muted mx-auto mb-0" style="max-width: 560px;">
+          Simple, transparent trip planning without rigid tourist packages.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3">
+          <div class="step-card">
+            <div class="step-icon-circle"><i class="bi bi-sliders"></i></div>
+            <h3 class="h6 fw-bold mb-2">Customize Your Package</h3>
+            <p class="small text-muted mb-0">
+              Choose sightseeing stops, mountain halts, and trip duration that fit your group.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="step-card">
+            <div class="step-icon-circle"><i class="bi bi-wallet2"></i></div>
+            <h3 class="h6 fw-bold mb-2">Share Expected Budget</h3>
+            <p class="small text-muted mb-0">
+              Tell us what you want to spend upfront with zero hidden charges.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="step-card">
+            <div class="step-icon-circle"><i class="bi bi-chat-dots"></i></div>
+            <h3 class="h6 fw-bold mb-2">Discuss &amp; Negotiate</h3>
+            <p class="small text-muted mb-0">
+              Talk directly with our coordinator to lock a fair, comfortable fare.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="step-card">
+            <div class="step-icon-circle"><i class="bi bi-geo-alt"></i></div>
+            <h3 class="h6 fw-bold mb-2">Pickup &amp; Destination</h3>
+            <p class="small text-muted mb-0">
+              Doorstep pickup from home, railway station, or airport anywhere in India.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clean Mountain Expeditions Gallery -->
+  <section class="section-pad bg-white">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5 gap-3">
+        <div>
+          <span class="eyebrow">Himalayan Trails</span>
+          <h2 class="fw-bold mb-1">Built for Indian Mountain Roads</h2>
+          <p class="text-muted mb-0">Experience sunrise peaks, pine valleys, and scenic mountain passes in comfort.</p>
+        </div>
+        <a href="packages.html" class="btn btn-ab-outline">
+          View Mountain Packages
+        </a>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="scenic-card tall">
+            <img src="assets/images/mountain-sunrise.jpg" alt="Himalayan snow peaks at golden sunrise" />
+            <div class="scenic-overlay">
+              <span class="clean-chip align-self-start mb-2">Himachal &amp; Uttarakhand</span>
+              <h3 class="h4 fw-bold mb-1">Himalayan Sunrise Routes</h3>
+              <p class="small text-white-50 mb-0">
+                Manali, Shimla, Auli, and Chopta with experienced hill drivers.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="row g-4">
+            <div class="col-12">
+              <div class="scenic-card" style="height: 220px;">
+                <img src="assets/images/mountain-highway.jpg" alt="Winding Himalayan mountain highway" />
+                <div class="scenic-overlay">
+                  <h3 class="h5 fw-bold mb-1">Spiti &amp; Ladakh High Passes</h3>
+                  <p class="small text-white-50 mb-0">Scorpio-N, Innova Crysta &amp; Tempo Travellers for rugged terrain.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="scenic-card" style="height: 210px;">
+                <img src="assets/images/dest-manali.jpg" alt="Manali snow mountains" />
+                <div class="scenic-overlay">
+                  <h3 class="h6 fw-bold mb-0">Manali &amp; Solang</h3>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="scenic-card" style="height: 210px;">
+                <img src="assets/images/dest-kedarnath.jpg" alt="Kedarnath Himalayan mountains" />
+                <div class="scenic-overlay">
+                  <h3 class="h6 fw-bold mb-0">Kedarnath Valley</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clean Indian Fleet Preview -->
+  <section class="section-pad bg-ab-warm">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5 gap-3">
+        <div>
+          <span class="eyebrow">100% Indian Fleet</span>
+          <h2 class="fw-bold mb-1">Choose Your Vehicle</h2>
+          <p class="text-muted mb-0">Clean, yellow-plate Indian vehicles maintained for highway and hill comfort.</p>
+        </div>
+        <a href="fleet.html" class="btn btn-ab-outline">
+          See All 6 Vehicles
+        </a>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="ab-card d-flex flex-column">
+            <div class="vehicle-img-wrap">
+              <img src="assets/images/vehicle-ertiga.jpg" alt="White Maruti Suzuki Ertiga" />
+            </div>
+            <div class="p-4 d-flex flex-column flex-grow-1">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="clean-chip">Family MPV</span>
+                <span class="small text-muted">6+1 Seats</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Maruti Suzuki Ertiga</h3>
+              <p class="small text-muted mb-4">
+                Dual AC, roof luggage carrier, and smooth comfort for family hill trips.
+              </p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-3 border-top">
+                <span class="fw-bold text-ab-orange fs-5">₹15 <span class="small fw-normal text-muted">/ km</span></span>
+                <a href="contact.html?vehicle=Maruti%20Suzuki%20Ertiga#bookingFormSection" class="btn btn-ab-orange btn-sm px-3">
+                  Book Ertiga
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="ab-card d-flex flex-column">
+            <div class="vehicle-img-wrap">
+              <img src="assets/images/vehicle-dzire.jpg" alt="White Maruti Suzuki Dzire" />
+            </div>
+            <div class="p-4 d-flex flex-column flex-grow-1">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="clean-chip">Sedan</span>
+                <span class="small text-muted">4+1 Seats</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Maruti Suzuki Dzire</h3>
+              <p class="small text-muted mb-4">
+                Economical Indian sedan ideal for couples, weekend drives, and city tours.
+              </p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-3 border-top">
+                <span class="fw-bold text-ab-orange fs-5">₹12 <span class="small fw-normal text-muted">/ km</span></span>
+                <a href="contact.html?vehicle=Maruti%20Suzuki%20Dzire#bookingFormSection" class="btn btn-ab-orange btn-sm px-3">
+                  Book Dzire
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="ab-card d-flex flex-column">
+            <div class="vehicle-img-wrap">
+              <img src="assets/images/vehicle-tempo.jpg" alt="White Force Tempo Traveller" />
+            </div>
+            <div class="p-4 d-flex flex-column flex-grow-1">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="clean-chip">Group Van</span>
+                <span class="small text-muted">12–17 Seats</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Force Tempo Traveller</h3>
+              <p class="small text-muted mb-4">
+                Pushback seats, wide windows, and large boot space for friend &amp; family groups.
+              </p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-3 border-top">
+                <span class="fw-bold text-ab-orange fs-5">₹24 <span class="small fw-normal text-muted">/ km</span></span>
+                <a href="contact.html?vehicle=Force%20Tempo%20Traveller#bookingFormSection" class="btn btn-ab-orange btn-sm px-3">
+                  Book Tempo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Indian Destinations -->
+  <section class="section-pad bg-white">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="eyebrow">Top Destinations</span>
+        <h2 class="fw-bold mb-2">Where Are We Driving Next?</h2>
+        <p class="text-muted mb-0">Flexible pickup points and custom itineraries across North &amp; West India.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3">
+          <a href="packages.html" class="d-block scenic-card">
+            <img src="assets/images/dest-manali.jpg" alt="Manali Himachal Pradesh" />
+            <div class="scenic-overlay">
+              <span class="small text-ab-yellow fw-semibold">Himachal Pradesh</span>
+              <h3 class="h5 fw-bold mb-1">Manali</h3>
+              <span class="small text-white-50">4N/5D • Custom Cab</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <a href="packages.html" class="d-block scenic-card">
+            <img src="assets/images/dest-rishikesh.jpg" alt="Rishikesh Uttarakhand" />
+            <div class="scenic-overlay">
+              <span class="small text-ab-yellow fw-semibold">Uttarakhand</span>
+              <h3 class="h5 fw-bold mb-1">Rishikesh</h3>
+              <span class="small text-white-50">2N/3D • Weekend Escape</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <a href="packages.html" class="d-block scenic-card">
+            <img src="assets/images/dest-jaipur.jpg" alt="Jaipur Rajasthan" />
+            <div class="scenic-overlay">
+              <span class="small text-ab-yellow fw-semibold">Rajasthan</span>
+              <h3 class="h5 fw-bold mb-1">Jaipur</h3>
+              <span class="small text-white-50">2N/3D • Heritage Tour</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <a href="packages.html" class="d-block scenic-card">
+            <img src="assets/images/dest-kedarnath.jpg" alt="Kedarnath Uttarakhand" />
+            <div class="scenic-overlay">
+              <span class="small text-ab-yellow fw-semibold">Char Dham</span>
+              <h3 class="h5 fw-bold mb-1">Kedarnath</h3>
+              <span class="small text-white-50">4N/5D • Yatra Special</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clean Mountain CTA Band -->
+  <section class="mountain-band">
+    <div class="container text-center">
+      <span class="hero-pill mb-3">Don't Just Travel. Travel Your Way!</span>
+      <h2 class="display-6 fw-bold mb-3">Ready to Plan Your Indian Road Trip?</h2>
+      <p class="text-white-50 mx-auto mb-4" style="max-width: 580px;">
+        Share your expected budget and vehicle choice today — zero surge pricing, direct WhatsApp coordination.
+      </p>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <a href="contact.html#bookingFormSection" class="btn btn-ab-orange btn-lg">
+          Book Your Ride Today
+        </a>
+        <a href="https://wa.me/917840871273" target="_blank" rel="noopener" class="btn btn-ab-yellow btn-lg">
+          <i class="bi bi-whatsapp me-2"></i> +91 7840871273
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clean Footer -->
+  <footer class="ab-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-4">
+          <div class="ab-brand-text fs-3 mb-2">
+            <span class="text-white">AWARA</span><span class="text-ab-orange">BOOK</span>
+          </div>
+          <p class="small text-secondary mb-3">
+            Your Trip. Your Budget. Your Choice. Custom Indian road trips and tourist cab rentals.
+          </p>
+          <span class="small text-ab-yellow fw-semibold">#TravelWithAwarabook</span>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="h6 fw-semibold text-white mb-3">Pages</h4>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="fleet.html">Our Fleet</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h4 class="h6 fw-semibold text-white mb-3">Indian Vehicles</h4>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li><a href="fleet.html">Maruti Suzuki Ertiga</a></li>
+            <li><a href="fleet.html">Maruti Suzuki Dzire</a></li>
+            <li><a href="fleet.html">Toyota Innova Crysta</a></li>
+            <li><a href="fleet.html">Mahindra Scorpio-N</a></li>
+            <li><a href="fleet.html">Force Tempo Traveller</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="h6 fw-semibold text-white mb-3">Connect</h4>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li><a href="tel:+917840871273"><i class="bi bi-whatsapp text-success me-2"></i>+91 7840871273</a></li>
+            <li><a href="https://instagram.com/awarabook" target="_blank" rel="noopener"><i class="bi bi-instagram text-ab-orange me-2"></i>@awarabook</a></li>
+            <li><i class="bi bi-geo-alt text-ab-yellow me-2"></i>Delhi NCR • Pan-India</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center pt-4 gap-2 small">
+        <div>&copy; 2026 Awarabook Travel Agency.</div>
+        <div class="d-flex flex-wrap align-items-center gap-3">
+          <span>+91 7840871273</span>
+          <span>|</span>
+          <span>@awarabook</span>
+          <span>|</span>
+          <span class="text-ab-yellow">#TravelWithAwarabook</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/917840871273?text=Namaste%20Awarabook!%20I%20want%20to%20plan%20a%20trip."
+    target="_blank"
+    rel="noopener"
+    class="whatsapp-float"
+    aria-label="Chat on WhatsApp"
+  >
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
