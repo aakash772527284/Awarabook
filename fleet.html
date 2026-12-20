@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Indian Fleet | Awarabook</title>
+  <meta
+    name="description"
+    content="Explore Awarabook's 100% Indian commercial tourist fleet: Maruti Suzuki Dzire, Maruti Suzuki Ertiga, Toyota Innova Crysta, Mahindra Scorpio-N, Force Tempo Traveller, and Force Urbania."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Clean Navbar -->
+  <nav class="navbar navbar-expand-lg ab-navbar sticky-top py-3">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <svg width="42" height="34" viewBox="0 0 64 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M4 44L22 14L33 30L42 18L60 44H4Z" fill="#16181D" />
+          <path d="M22 14L27 22L22 25L18 21L22 14Z" fill="#FFFFFF" opacity="0.9" />
+          <path d="M42 18L47 26L42 28L38 24L42 18Z" fill="#FFFFFF" opacity="0.9" />
+          <path d="M21 44C26 36 33 33 41 29C35 35 32 40 31 44H21Z" fill="#F57C00" />
+          <path d="M42 6C38.686 6 36 8.686 36 12C36 16.5 42 23 42 23C42 23 48 16.5 48 12C48 8.686 45.314 6 42 6Z" fill="#F57C00" />
+          <circle cx="42" cy="12" r="2.4" fill="#FFFFFF" />
+        </svg>
+        <div class="d-flex flex-column">
+          <span class="ab-brand-text">
+            <span class="text-ab-charcoal">AWARA</span><span class="text-ab-orange">BOOK</span>
+          </span>
+          <span class="ab-brand-tagline">Your Trip. Your Budget. Your Choice.</span>
+        </div>
+      </a>
+
+      <button
+        class="navbar-toggler border-0 shadow-none"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="fleet.html">Our Fleet</a></li>
+          <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3">
+          <a href="tel:+917840871273" class="small fw-semibold text-ab-charcoal d-none d-xl-inline-flex align-items-center gap-1">
+            <i class="bi bi-telephone text-ab-orange"></i> +91 7840871273
+          </a>
+          <a href="contact.html#bookingFormSection" class="btn btn-ab-orange btn-sm px-4 py-2">
+            Book Your Ride
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Clean Mountain Header -->
+  <section class="page-hero page-hero-highway">
+    <div class="container">
+      <nav aria-label="breadcrumb" class="mb-2">
+        <ol class="breadcrumb small mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Our Fleet</li>
+        </ol>
+      </nav>
+      <h1 class="display-5 fw-bold mb-2">
+        100% Indian <span class="text-ab-yellow">Tourist Fleet</span>
+      </h1>
+      <p class="text-white-50 mb-0" style="max-width: 600px;">
+        Clean, yellow-plate commercial vehicles ready for Indian highways and mountain passes.
+      </p>
+    </div>
+  </section>
+
+  <!-- Fleet Grid -->
+  <section class="section-pad bg-ab-warm">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-5">
+        <div class="d-flex flex-wrap gap-2">
+          <button type="button" class="filter-btn active" data-filter-group="fleet" data-filter-target="all">All Vehicles</button>
+          <button type="button" class="filter-btn" data-filter-group="fleet" data-filter-target="sedan">Sedan (4+1)</button>
+          <button type="button" class="filter-btn" data-filter-group="fleet" data-filter-target="mpv">Family MPV (6–7)</button>
+          <button type="button" class="filter-btn" data-filter-group="fleet" data-filter-target="suv">Mountain SUV</button>
+          <button type="button" class="filter-btn" data-filter-group="fleet" data-filter-target="van">Tempo &amp; Urbania</button>
+        </div>
+        <span class="small text-muted">Negotiable package rates available on all rides</span>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-item-group="fleet" data-category="sedan">
+          <div class="ab-card d-flex flex-column">
+            <div class="vehicle-img-wrap">
+              <img src="assets/images/vehicle-dzire.jpg" alt="Maruti Suzuki Dzire" />
+            </div>
+            <div class="p-4 d-flex flex-column flex-grow-1">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="clean-chip">Sedan</span>
+                <span class="small text-muted">4+1 Seats • 3 Bags</span>
+              </div>
+              <h2 class="h5 fw-bold mb-2">Maruti Suzuki Dzire</h2>
+              <p class="small text-muted mb-4">
+                Economical Indian sedan ideal for couples, small families, Rishikesh drives &amp; Jaipur tours.
+              </p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-3 border-top">
+                <span class="fw-bold text-ab-orange fs-5">₹12 <span class="small fw-normal text-muted">/ km</span></span>
+                <a href="contact.html?vehicle=Maruti%20Suzuki%20Dzire#bookingFormSection" class="btn btn-ab-orange btn-sm px-3">Book Dzire</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-item-group="fleet" data-category="mpv">
+          <div class="ab-card d-flex flex-column">
+            <div class="vehicle-img-wrap">
+              <img src="assets/images/vehicle-ertiga.jpg" alt="Maruti Suzuki Ertiga" />
+            </div>
+            <div class="p-4 d-flex flex-column flex-grow-1">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="clean-chip">Family MPV</span>
+                <span class="small text-muted">6+1 Seats • Roof Carrier</span>
+              </div>
+              <h2 class="h5 fw-bold mb-2">Maruti Suzuki Ertiga</h2>
+              <p class="small text-muted mb-4">
+                Spacious 3-row family MPV with dual AC for Manali, Shimla, Mussoorie &amp; Nainital.
+              </p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-3 border-top">
+                <span class="fw-bold text-ab-orange fs-5">₹15 <span class="small fw-normal text-muted">/ km</span></span>
+                <a href="contact.html?vehicle=Maruti%20Suzuki%20Ertiga#bookingFormSection" class="btn btn-ab-orange btn-sm px-3">Book Ertiga</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-item-group="fleet" data-category="mpv">
+          <div class="ab-card d-flex flex-column">
+            <div class="vehicle-img-wrap">
+              <img src="assets/images/vehicle-innova.jpg" alt="Toyota Innova Crysta" />
+            </div>
+            <div class="p-4 d-flex flex-column flex-grow-1">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="clean-chip">Premium MPV</span>
+                <span class="small text-muted">6+1 / 7+1 Captain Seats</span>
+              </div>
+              <h2 class="h5 fw-bold mb-2">Toyota Innova Crysta</h2>
+              <p class="small text-muted mb-4">
+                Plush captain-seat comfort built for Kedarnath, Char Dham &amp; long Rajasthan tours.
+              </p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-3 border-top">
+                <span class="fw-bold text-ab-orange fs-5">₹19 <span class="small fw-normal text-muted">/ km</span></span>
+                <a href="contact.html?vehicle=Toyota%20Innova%20Crysta#bookingFormSection" class="btn btn-ab-orange btn-sm px-3">Book Crysta</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-item-group="fleet" data-category="suv">
+          <div class="ab-card d-flex flex-column">
+            <div class="vehicle-img-wrap">
+              <img src="assets/images/vehicle-scorpio.jpg" alt="Mahindra Scorpio-N" />
+            </div>
+            <div class="p-4 d-flex flex-column flex-grow-1">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="clean-chip">Mountain SUV</span>
+                <span class="small text-muted">6+1 Seats • High Clearance</span>
+              </div>
+              <h2 class="h5 fw-bold mb-2">Mahindra Scorpio-N</h2>
+              <p class="small text-muted mb-4">
+                High-torque Indian SUV engineered for Spiti Valley, Leh-Ladakh &amp; steep Himalayan passes.
+              </p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-3 border-top">
+                <span class="fw-bold text-ab-orange fs-5">₹20 <span class="small fw-normal text-muted">/ km</span></span>
+                <a href="contact.html?vehicle=Mahindra%20Scorpio-N#bookingFormSection" class="btn btn-ab-orange btn-sm px-3">Book Scorpio</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-item-group="fleet" data-category="van">
+          <div class="ab-card d-flex flex-column">
+            <div class="vehicle-img-wrap">
+              <img src="assets/images/vehicle-tempo.jpg" alt="Force Tempo Traveller" />
+            </div>
+            <div class="p-4 d-flex flex-column flex-grow-1">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="clean-chip">Group Van</span>
+                <span class="small text-muted">12 / 17 Pushback Seats</span>
+              </div>
+              <h2 class="h5 fw-bold mb-2">Force Tempo Traveller</h2>
+              <p class="small text-muted mb-4">
+                India's favourite group van for college trips, joint families &amp; corporate offsites.
+              </p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-3 border-top">
+                <span class="fw-bold text-ab-orange fs-5">₹24 <span class="small fw-normal text-muted">/ km</span></span>
+                <a href="contact.html?vehicle=Force%20Tempo%20Traveller#bookingFormSection" class="btn btn-ab-orange btn-sm px-3">Book Tempo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-item-group="fleet" data-category="van">
+          <div class="ab-card d-flex flex-column">
+            <div class="vehicle-img-wrap">
+              <img src="assets/images/vehicle-urbania.jpg" alt="Force Urbania" />
+            </div>
+            <div class="p-4 d-flex flex-column flex-grow-1">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="clean-chip">Luxury Van</span>
+                <span class="small text-muted">13 / 17 Reclining Seats</span>
+              </div>
+              <h2 class="h5 fw-bold mb-2">Force Urbania Luxury</h2>
+              <p class="small text-muted mb-4">
+                Next-gen Indian luxury van with panoramic windows, individual AC vents &amp; quiet ride.
+              </p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-3 border-top">
+                <span class="fw-bold text-ab-orange fs-5">₹30 <span class="small fw-normal text-muted">/ km</span></span>
+                <a href="contact.html?vehicle=Force%20Urbania#bookingFormSection" class="btn btn-ab-orange btn-sm px-3">Book Urbania</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clean Mountain CTA Strip -->
+  <section class="mountain-band">
+    <div class="container d-flex flex-column flex-lg-row justify-content-between align-items-lg-center gap-4">
+      <div>
+        <span class="eyebrow text-ab-yellow">Himalaya-Ready Vehicles</span>
+        <h2 class="fw-bold mb-1">Every Vehicle Inspected Before Your Climb</h2>
+        <p class="text-white-50 mb-0">
+          Valid hill-state permits, roof carriers, and experienced mountain drivers included.
+        </p>
+      </div>
+      <a href="contact.html#bookingFormSection" class="btn btn-ab-orange btn-lg flex-shrink-0">
+        Book Your Cab
+      </a>
+    </div>
+  </section>
+
+  <!-- Clean Tariff Table -->
+  <section class="section-pad bg-white">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="eyebrow">Transparent Pricing</span>
+        <h2 class="fw-bold mb-2">Standard Outstation Tariff</h2>
+        <p class="text-muted mb-0">
+          Want a fixed all-inclusive package instead? Share your expected budget and we'll customize it.
+        </p>
+      </div>
+
+      <div class="table-responsive rounded-4 border">
+        <table class="table table-hover align-middle mb-0">
+          <thead class="bg-ab-warm">
+            <tr>
+              <th class="py-3 px-4 fw-semibold">Indian Vehicle</th>
+              <th class="py-3 fw-semibold">Seating</th>
+              <th class="py-3 fw-semibold">Per-Km Rate</th>
+              <th class="py-3 fw-semibold">Min. Km / Day</th>
+              <th class="py-3 fw-semibold">Driver Bata / Day</th>
+              <th class="py-3 pe-4 text-end fw-semibold">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="px-4 fw-medium">Maruti Suzuki Dzire</td>
+              <td>4 + 1</td>
+              <td class="fw-semibold text-ab-orange">₹12 / km</td>
+              <td>250 km</td>
+              <td>₹350</td>
+              <td class="pe-4 text-end"><a href="contact.html?vehicle=Maruti%20Suzuki%20Dzire#bookingFormSection" class="btn btn-sm btn-ab-outline">Quote</a></td>
+            </tr>
+            <tr>
+              <td class="px-4 fw-medium">Maruti Suzuki Ertiga</td>
+              <td>6 + 1</td>
+              <td class="fw-semibold text-ab-orange">₹15 / km</td>
+              <td>250 km</td>
+              <td>₹400</td>
+              <td class="pe-4 text-end"><a href="contact.html?vehicle=Maruti%20Suzuki%20Ertiga#bookingFormSection" class="btn btn-sm btn-ab-outline">Quote</a></td>
+            </tr>
+            <tr>
+              <td class="px-4 fw-medium">Toyota Innova Crysta</td>
+              <td>6+1 / 7+1</td>
+              <td class="fw-semibold text-ab-orange">₹19 / km</td>
+              <td>250 km</td>
+              <td>₹450</td>
+              <td class="pe-4 text-end"><a href="contact.html?vehicle=Toyota%20Innova%20Crysta#bookingFormSection" class="btn btn-sm btn-ab-outline">Quote</a></td>
+            </tr>
+            <tr>
+              <td class="px-4 fw-medium">Mahindra Scorpio-N</td>
+              <td>6 + 1</td>
+              <td class="fw-semibold text-ab-orange">₹20 / km</td>
+              <td>250 km</td>
+              <td>₹450</td>
+              <td class="pe-4 text-end"><a href="contact.html?vehicle=Mahindra%20Scorpio-N#bookingFormSection" class="btn btn-sm btn-ab-outline">Quote</a></td>
+            </tr>
+            <tr>
+              <td class="px-4 fw-medium">Force Tempo Traveller</td>
+              <td>12–17 + 1</td>
+              <td class="fw-semibold text-ab-orange">₹24 / km</td>
+              <td>250 km</td>
+              <td>₹600</td>
+              <td class="pe-4 text-end"><a href="contact.html?vehicle=Force%20Tempo%20Traveller#bookingFormSection" class="btn btn-sm btn-ab-outline">Quote</a></td>
+            </tr>
+            <tr>
+              <td class="px-4 fw-medium">Force Urbania Luxury</td>
+              <td>13–17 + 1</td>
+              <td class="fw-semibold text-ab-orange">₹30 / km</td>
+              <td>250 km</td>
+              <td>₹700</td>
+              <td class="pe-4 text-end"><a href="contact.html?vehicle=Force%20Urbania#bookingFormSection" class="btn btn-sm btn-ab-outline">Quote</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small text-muted mt-3 mb-0">
+        * Toll taxes, state border permits, and parking are billed on actuals or bundled into your negotiated fixed package.
+      </p>
+    </div>
+  </section>
+
+  <!-- Clean Footer -->
+  <footer class="ab-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-4">
+          <div class="ab-brand-text fs-3 mb-2">
+            <span class="text-white">AWARA</span><span class="text-ab-orange">BOOK</span>
+          </div>
+          <p class="small text-secondary mb-3">
+            Your Trip. Your Budget. Your Choice. Custom Indian road trips and tourist cab rentals.
+          </p>
+          <span class="small text-ab-yellow fw-semibold">#TravelWithAwarabook</span>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="h6 fw-semibold text-white mb-3">Pages</h4>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="fleet.html">Our Fleet</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h4 class="h6 fw-semibold text-white mb-3">Indian Vehicles</h4>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li><a href="fleet.html">Maruti Suzuki Ertiga</a></li>
+            <li><a href="fleet.html">Maruti Suzuki Dzire</a></li>
+            <li><a href="fleet.html">Toyota Innova Crysta</a></li>
+            <li><a href="fleet.html">Mahindra Scorpio-N</a></li>
+            <li><a href="fleet.html">Force Tempo Traveller</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="h6 fw-semibold text-white mb-3">Connect</h4>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li><a href="tel:+917840871273"><i class="bi bi-whatsapp text-success me-2"></i>+91 7840871273</a></li>
+            <li><a href="https://instagram.com/awarabook" target="_blank" rel="noopener"><i class="bi bi-instagram text-ab-orange me-2"></i>@awarabook</a></li>
+            <li><i class="bi bi-geo-alt text-ab-yellow me-2"></i>Delhi NCR • Pan-India</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center pt-4 gap-2 small">
+        <div>&copy; 2026 Awarabook Travel Agency.</div>
+        <div class="d-flex flex-wrap align-items-center gap-3">
+          <span>+91 7840871273</span>
+          <span>|</span>
+          <span>@awarabook</span>
+          <span>|</span>
+          <span class="text-ab-yellow">#TravelWithAwarabook</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/917840871273?text=Namaste%20Awarabook!%20I%20want%20to%20book%20an%20Indian%20vehicle."
+    target="_blank"
+    rel="noopener"
+    class="whatsapp-float"
+    aria-label="Chat on WhatsApp"
+  >
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
